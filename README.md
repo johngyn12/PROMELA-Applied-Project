@@ -1,1 +1,2 @@
-"# PROMELA-Applied-Project" 
+# PROMELA-Applied-Project
+PROMELA Project for Formal Software Engineering
